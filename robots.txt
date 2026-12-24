@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://veltorabridge.github.io/Veltora-Bridge/sitemap.xml
